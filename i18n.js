@@ -510,6 +510,7 @@ const EN = {
   "{0} — page {1} sur {2}": "{0} — page {1} of {2}",
   "A volé": "Flew",
   "Annoncé, sans vol": "Signed up, no flight",
+  "A volé, vu dans la trace d'un autre": "Flew, seen in another pilot's recording",
   "Venu sans réponse": "Came without answering",
   "Créneau inconnu": "Time slot unknown",
   "trace effacée : la conservation de son offre est passée": "track erased: its plan's retention has passed",
