@@ -133,7 +133,7 @@ function opViewKeys(e){
 }
 
 const OP_STATUS = {
-  flew: tr('A volé'), no_flight: tr('Annoncé, sans vol'), unexpected: tr('Venu sans réponse'), window_unknown: tr('Créneau inconnu'),
+  flew: tr('A volé'), seen_in_trace: tr("A volé, vu dans la trace d'un autre"), no_flight: tr('Annoncé, sans vol'), unexpected: tr('Venu sans réponse'), window_unknown: tr('Créneau inconnu'),
 };
 const OP_TRACK = {
   purged: tr('trace effacée : la conservation de son offre est passée'),

@@ -3,6 +3,17 @@
 Les dates sont celles de la livraison effective. Chaque version note ce qui a été
 **vérifié en exécutant**, pas seulement écrit.
 
+## v1.36 — 2026-11-29
+
+### Corrigé
+- **Un pilote vu dans la trace d'un autre est dit « A volé, vu dans la trace d'un autre »** :
+  FlightLedger compte désormais comme venu le pilote qui n'a pas versé sa trace mais que celle
+  d'un autre nomme (Brindille et Lafman sur Tripwire). Sans ce libellé, le Board aurait écrit
+  le code brut `seen_in_trace`.
+
+### Vérifié
+- `node tools/test_i18n.js` : 2909 vérifications, 0 en échec.
+
 ## v1.35 — 2026-11-26
 
 ### Corrigé
